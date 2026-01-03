@@ -33,7 +33,4 @@
   <img src="https://www.cucchiaio.it/content/dam/cucchiaio/it/ricette/2025/10/torta-al-cioccolato-soffice/Torta%20al%20cioccolato%20soffice-1.jpg" width="400">Clicca sulla foto per andare al video</a>
 </head>
 </html>
-  
-    <img src="https://www.cucchiaio.it/content/dam/cucchiaio/it/ricette/2025/10/torta-al-cioccolato-soffice/Torta%20al%20cioccolato%20soffice-1.jpg" width="400">Clicca sulla foto per andare al video</a>
-</head>
-</html>
+
